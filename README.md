@@ -66,7 +66,7 @@ A larger saved run (live PyPI, 2026-09-26, 36 packages, 77 files, about 25 s): 4
 
 ## Want it done for you?
 
-A written version of this audit (one row per package, a read of the unsigned and mismatched packages and what to do about each, one re-check after changes) is offered as a paid service at $300 per lockfile. It is being listed on the Gumroad store: <https://vedovino.gumroad.com/>.
+A written version of this audit (one row per package, a read of the unsigned and mismatched packages and what to do about each, one re-check after changes) is offered as a paid service at $300 per lockfile. It is being listed on the Gumroad store: <https://vedovino.gumroad.com/l/ylxrrv>.
 
 ## License
 
